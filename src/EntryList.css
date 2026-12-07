@@ -1,11 +1,17 @@
-.entryList {
-  background: rgba(100,100,100, 0.25);
-  margin: 4rem auto;
-  max-width: 50%;
-  padding: 2rem;
+.entry-list {
+  background: rgb(100 100 100 / 0.25);
+  margin: 2rem auto;
+  max-width: 40rem;
+  padding: 1.5rem 2rem;
 }
 
-.entryList .entry {
-  display: block;
-  margin: 0 0 0.25rem 0;
+.entry-list ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.entry-list li {
+  font-family: var(--font-mono);
+  margin-bottom: 0.25rem;
 }
